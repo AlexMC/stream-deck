@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A Stream Deck+ in four keys and a strip, in the colours its keys use for working, done, needs you and failed. -->
+  <style>
+    .case { fill: #1e1e2e; }
+    .strip { fill: #7f849c; }
+    @media (prefers-color-scheme: dark) {
+      .case { fill: #313244; }
+      .strip { fill: #a6adc8; }
+    }
+  </style>
+  <rect class="case" x="1" y="1" width="30" height="30" rx="7"/>
+  <rect x="5" y="5" width="10" height="8" rx="2" fill="#89b4fa"/>
+  <rect x="17" y="5" width="10" height="8" rx="2" fill="#a6e3a1"/>
+  <rect x="5" y="15" width="10" height="8" rx="2" fill="#f9e2af"/>
+  <rect x="17" y="15" width="10" height="8" rx="2" fill="#f38ba8"/>
+  <rect class="strip" x="5" y="25" width="22" height="2.5" rx="1.25"/>
+</svg>

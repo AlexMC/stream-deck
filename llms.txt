@@ -1,0 +1,21 @@
+# Stream Deck+ tools for the Mac
+
+> Four open-source projects by Alexandre Carvalho for Elgato's Stream Deck+ on macOS, all under the MIT license. There are no downloads yet: each repository's README explains how to build and install it.
+
+- Pocket Deck runs your Stream Deck+ profiles and their plugins in a floating window, for when the deck isn't with you, and shows that panel on your other Macs over Tailscale.
+- Rex Deck is a Stream Deck+ plugin for the coding agents running in Rex (superlogical.com/rex): pin panes to keys, see each agent's state, go through the ones that need you, and send common prompts.
+- Print Deck is a Stream Deck+ plugin for Bambu Lab 3D printers, over the local network only: progress, the plate, AMS spools, temperatures, controls, the camera, and alerts.
+- deck-attention is a local bus through which these decks, and anything else on the Mac, show each other what needs you.
+
+## Projects
+
+- [Pocket Deck](https://github.com/AlexMC/pocket-deck): README with setup, use, skins and notes for plugin authors
+- [Rex Deck](https://github.com/AlexMC/rex-deck): README with install, the keys and dials, and how it talks to Rex
+- [Print Deck](https://github.com/AlexMC/print-deck): README with install, Developer Mode, the keys and dials, and how it talks to the printers
+- [deck-attention](https://github.com/AlexMC/deck-attention): README and the library
+- [deck-attention protocol](https://github.com/AlexMC/deck-attention/blob/main/SPEC.md): the file format and how items are opened
+
+## This site
+
+- [Stream Deck+ tools](https://alexmc.github.io/stream-deck/): one page about all four
+- [Privacy](https://alexmc.github.io/stream-deck/privacy.html)

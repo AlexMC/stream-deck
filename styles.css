@@ -1,0 +1,385 @@
+/* The decks' Catppuccin colours: Latte by day, Mocha by night. Blue is the one accent, used for links, buttons and focus;
+   the keys' other colours stay in the pictures. Spacing runs on an 8 px scale. */
+:root {
+  color-scheme: light dark;
+  --bg: #eff1f5;
+  --text: #4c4f69;
+  --strong: #2b2d3f;
+  --muted: #5c5f77;
+  --border: #ccd0da;
+  --code: #e6e9ef;
+  --accent: #1d4fc4;
+  --on-accent: #eff1f5;
+
+  --s1: 0.5rem;
+  --s2: 1rem;
+  --s3: 1.5rem;
+  --s4: 2rem;
+  --s6: 3rem;
+  --s8: 4rem;
+  --s12: 6rem;
+
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --page: 64rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1e2e;
+    --text: #cdd6f4;
+    --strong: #e6ebfa;
+    --muted: #a6adc8;
+    --border: #313244;
+    --code: #181825;
+    --accent: #89b4fa;
+    --on-accent: #1e1e2e;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 var(--sans);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+code,
+pre {
+  font-family: var(--mono);
+  font-size: 0.9375em;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--strong);
+  line-height: 1.15;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.25rem);
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 1.5rem + 1vw, 2.25rem);
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+/* ---- The page */
+
+.skip {
+  position: absolute;
+  left: var(--s2);
+  top: -4rem;
+  padding: var(--s1) var(--s2);
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 6px;
+  z-index: 1;
+}
+
+.skip:focus {
+  top: var(--s2);
+}
+
+.wrap {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 0 var(--s3);
+}
+
+.site-header .wrap,
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s1) var(--s3);
+}
+
+.site-header .wrap {
+  padding-top: var(--s3);
+  padding-bottom: var(--s3);
+}
+
+.site-name {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+  color: var(--strong);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.intro {
+  padding: var(--s8) 0 var(--s6);
+}
+
+.lede {
+  margin-top: var(--s3);
+  max-width: 40rem;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.status {
+  margin-top: var(--s2);
+  max-width: 40rem;
+  color: var(--muted);
+}
+
+/* The four projects, each a line: what it is beside its name. */
+.contents ul {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--s4);
+  border-top: 1px solid var(--border);
+}
+
+.contents li {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: var(--s1) var(--s3);
+  padding: var(--s2) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.contents a {
+  font-weight: 600;
+}
+
+/* ---- One section per project */
+
+.project {
+  padding: var(--s8) 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: var(--s2);
+}
+
+/* The contents list already ends on a rule. */
+.intro + .project {
+  border-top: 0;
+  padding-top: var(--s4);
+}
+
+.project > p {
+  margin-top: var(--s2);
+  max-width: 40rem;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+figure {
+  margin: var(--s4) 0 0;
+}
+
+figcaption {
+  margin-top: var(--s1);
+  color: var(--muted);
+  font-size: 1rem;
+  max-width: 40rem;
+}
+
+.shot-deck {
+  max-width: 800px;
+}
+
+.shot-panel {
+  max-width: 556px;
+}
+
+/* Pocket Deck's screenshots get the corners the deck pictures are drawn with. */
+.shot-panel img,
+.skins img {
+  border-radius: 12px;
+}
+
+/* The Island and the Halo side by side, at their sizes on screen. */
+.skins {
+  display: grid;
+  grid-template-columns: 540fr 280fr;
+  gap: var(--s3);
+  align-items: start;
+  max-width: 844px;
+  margin-top: var(--s4);
+}
+
+.skins figure {
+  margin: 0;
+}
+
+/* What it does beside what it needs: the list is the main column, the rest compact. */
+.details {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: var(--s4) var(--s6);
+  margin-top: var(--s6);
+}
+
+.details ul,
+.details ol {
+  padding-left: 1.25rem;
+  max-width: 40rem;
+}
+
+.details li + li {
+  margin-top: var(--s1);
+}
+
+.needs h3 + p,
+.needs h3 + ul {
+  margin-top: var(--s1);
+}
+
+.needs ul {
+  padding-left: 1.25rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s3);
+  margin-top: var(--s4);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+pre {
+  margin: 0;
+  padding: var(--s2) var(--s3);
+  max-width: 44rem;
+  overflow-x: auto;
+  background: var(--code);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+.site-footer {
+  padding: var(--s6) 0 var(--s8);
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.site-footer p {
+  max-width: 44rem;
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1) var(--s3);
+  list-style: none;
+  padding: 0;
+}
+
+/* ---- A plain page (privacy, not found) */
+
+.plain {
+  padding-top: var(--s8);
+  padding-bottom: var(--s12);
+}
+
+.plain p,
+.plain ul {
+  margin-top: var(--s2);
+  max-width: 40rem;
+}
+
+.plain h2 {
+  margin-top: var(--s6);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 44rem) {
+  .contents li,
+  .details,
+  .skins {
+    grid-template-columns: 1fr;
+  }
+
+  .contents li {
+    gap: 0;
+  }
+
+  .intro {
+    padding-top: var(--s6);
+  }
+
+  .project {
+    padding: var(--s6) 0;
+  }
+
+  .skins figure:last-child img {
+    max-width: 280px;
+  }
+}

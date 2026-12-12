@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Stream Deck+ tools for the Mac: Pocket Deck, Rex Deck, Print Deck</title>
+  <meta name="description" content="Open-source tools for Elgato's Stream Deck+ on macOS: Pocket Deck runs your deck in a floating window, Rex Deck follows coding agents in Rex, Print Deck watches Bambu Lab printers, and deck-attention connects them.">
+  <link rel="canonical" href="https://alexmc.github.io/stream-deck/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eff1f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1e1e2e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stream Deck+ tools">
+  <meta property="og:title" content="Stream Deck+ tools for the Mac">
+  <meta property="og:description" content="Pocket Deck, Rex Deck, Print Deck and deck-attention: open-source tools for Elgato's Stream Deck+ on macOS.">
+  <meta property="og:url" content="https://alexmc.github.io/stream-deck/">
+  <meta property="og:image" content="https://alexmc.github.io/stream-deck/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Two Stream Deck+ decks: Rex Deck with six coding agents and its Inbox, and Print Deck with two printers, four spools and their temperatures.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="./"><img src="icon.svg" alt="" width="28" height="28">Stream Deck+ tools</a>
+      <a href="https://github.com/AlexMC">AlexMC on GitHub</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="intro" aria-labelledby="title">
+        <h1 id="title">Stream Deck+ tools for the Mac</h1>
+        <p class="lede">Four open-source projects for Elgato's Stream Deck+ on macOS: a floating window that runs your Stream Deck plugins when the deck isn't with you, a plugin for the coding agents running in Rex, one for Bambu Lab 3D printers, and a small bus that lets them show each other what needs you.</p>
+        <p class="status">There are no downloads yet. Each project's README explains how to build and install it.</p>
+        <nav class="contents" aria-label="Projects">
+          <ul>
+            <li><a href="#pocket-deck">Pocket Deck</a><span>Your Stream Deck+ in a floating window, on any Mac.</span></li>
+            <li><a href="#rex-deck">Rex Deck</a><span>A panel for the coding agents running in Rex.</span></li>
+            <li><a href="#print-deck">Print Deck</a><span>A panel for Bambu Lab 3D printers.</span></li>
+            <li><a href="#deck-attention">deck-attention</a><span>Lets your decks show each other what needs you.</span></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="project" id="pocket-deck" aria-labelledby="pocket-deck-title">
+        <h2 id="pocket-deck-title">Pocket Deck</h2>
+        <p>Your Stream Deck+ in a floating window, for when the deck isn't with you. It shows your own profiles from the Stream Deck app and runs their plugins, so the keys, the dials and the touch strip work as they do on the deck.</p>
+
+        <figure class="shot-panel">
+          <img src="images/pocket-deck-panel-556.webp" srcset="images/pocket-deck-panel-556.webp 1x, images/pocket-deck-panel-1112.webp 2x" width="556" height="418" fetchpriority="high"
+            alt="Pocket Deck's panel: eight Rex Deck keys, the touch strip and four dial controls, with the title bar open on the Rex Deck and Print Deck profile tabs.">
+          <figcaption>The panel with Rex Deck+ open. Point at its top edge for the profile tabs, the pages and its four sizes.</figcaption>
+        </figure>
+
+        <div class="skins">
+          <figure>
+            <img src="images/pocket-deck-island-540.webp" srcset="images/pocket-deck-island-540.webp 1x, images/pocket-deck-island-1080.webp 2x" width="540" height="330" loading="lazy"
+              alt="The Island skin opened from the top of the screen: the eight keys as tiles, each with its program, name and state, over the touch strip.">
+            <figcaption>The Island hangs from the notch as one line, and opens when you point at it.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/pocket-deck-halo-280.webp" srcset="images/pocket-deck-halo-280.webp 1x, images/pocket-deck-halo-560.webp 2x" width="280" height="336" loading="lazy"
+              alt="The Halo skin: a ring of eight coloured arcs, one per key, around the key that needs you, which reads infra, needs you.">
+            <figcaption>The Halo: one arc per key, around the one that needs you.</figcaption>
+          </figure>
+        </div>
+
+        <div class="details">
+          <ul>
+            <li>Floats above every app and Space without taking focus, in four sizes: the whole deck, the strip and dials, the keys, or one key.</li>
+            <li>Runs Node, native and HTML plugins, Marketplace ones included, and Stream Deck's common built-in actions: Website, Open, Hotkey, Text, media keys, pages and profiles.</li>
+            <li>Six skins draw each key from what it means instead of its picture: at the notch, along the bottom, at the right edge, under the menu bar, as a ring, or as a small panel.</li>
+            <li>On another Mac, it shows the panel of the Mac with the deck over Tailscale. Your plugins keep running at home, next to what they control.</li>
+            <li>Keyboard shortcuts for keys, dials, profiles and pages, and one to show or hide the panel from anywhere.</li>
+          </ul>
+          <div class="needs">
+            <h3>What it needs</h3>
+            <ul>
+              <li>macOS 14 or later</li>
+              <li>The Stream Deck app, with your Stream Deck+ profiles, on the Mac with the deck</li>
+              <li>Tailscale, to reach it from another Mac</li>
+              <li>Node 24 and Swift 6, to build it</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a class="button" href="https://github.com/AlexMC/pocket-deck">Pocket Deck on GitHub</a>
+          <a href="https://github.com/AlexMC/pocket-deck#development">How to build Pocket Deck</a>
+        </div>
+      </section>
+
+      <section class="project" id="rex-deck" aria-labelledby="rex-deck-title">
+        <h2 id="rex-deck-title">Rex Deck</h2>
+        <p>A Stream Deck+ panel for the coding agents running in <a href="https://www.superlogical.com/rex">Rex</a>. Pin panes to keys, see what each agent is doing, jump to the ones that need you, and send common prompts without touching the keyboard.</p>
+
+        <figure class="shot-deck">
+          <img src="images/rex-deck-home-800.webp" srcset="images/rex-deck-home-800.webp 1x, images/rex-deck-home-1600.webp 2x" width="800" height="466" loading="lazy"
+            alt="Rex Deck on a Stream Deck+: six agent keys reading working, done, needs you, idle and failed, the Inbox counting 3, and the Actions key.">
+          <figcaption>Each key is a small arcade cabinet: the program in the pane, the pane's name, its state, and the last thing the agent said.</figcaption>
+        </figure>
+
+        <div class="details">
+          <ul>
+            <li>Press an empty key to pin the pane you're in; press a pinned key to go to its pane in Rex.</li>
+            <li>A key's colour is what its agent reports: blue for working, yellow for needs you, green for done, red for failed. A key whose agent waits on you blinks until you look at it.</li>
+            <li>The Inbox counts what waits on you, the agents that are blocked, failed or finished, and takes you through them with what each one asked on the touch strip.</li>
+            <li>Actions send Continue, Status, Verify, Zoom or Stop to the pane you're in.</li>
+            <li>A port of <a href="https://github.com/Pimpmuckl/herdr-streamdeck">herdr-streamdeck</a>, by Jonathan Liebig and contributors, from Herdr to Rex.</li>
+          </ul>
+          <div class="needs">
+            <h3>What it needs</h3>
+            <ul>
+              <li>Rex, with its <code>rex</code> command on your <code>PATH</code> and Remote Control on</li>
+              <li>The Stream Deck app 7.1 or later, and a Stream Deck+</li>
+              <li>Node.js 20 or later</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="shot-deck">
+          <img src="images/rex-deck-inbox-800.webp" srcset="images/rex-deck-inbox-800.webp 1x, images/rex-deck-inbox-1600.webp 2x" width="800" height="466" loading="lazy"
+            alt="Rex Deck with the Inbox open: the touch strip reads needs approval, infra, 1 of 3, approve deploy, press dial 2.">
+          <figcaption>The Inbox open on an agent that asks for approval; the second dial opens its pane.</figcaption>
+        </figure>
+
+        <div class="actions">
+          <a class="button" href="https://github.com/AlexMC/rex-deck">Rex Deck on GitHub</a>
+          <a href="https://github.com/AlexMC/rex-deck#install">How to install Rex Deck</a>
+        </div>
+      </section>
+
+      <section class="project" id="print-deck" aria-labelledby="print-deck-title">
+        <h2 id="print-deck-title">Print Deck</h2>
+        <p>A Stream Deck+ panel for Bambu Lab 3D printers: both printers at a glance, the plate being printed, the AMS spools and the temperatures, with alerts when a print finishes, fails or needs you. It talks to the printers on your own network, with no Bambu account and no cloud.</p>
+
+        <figure class="shot-deck">
+          <img src="images/print-deck-home-800.webp" srcset="images/print-deck-home-800.webp 1x, images/print-deck-home-1600.webp 2x" width="800" height="466" loading="lazy"
+            alt="Print Deck on a Stream Deck+: an A1 mini heating its bed, an X1C printing at 67%, the plate on layer 17 of 204, the alerts, four AMS spools, and the nozzle, bed and chamber temperatures with their history.">
+          <figcaption>The X1C selected: its spools on the keys, its temperatures on the touch strip.</figcaption>
+        </figure>
+
+        <div class="details">
+          <ul>
+            <li>Each printer is an arcade cabinet that fills up as the print goes, and reads CLEAR! when it finishes or GAME OVER when it fails.</li>
+            <li>The plate key shows the slicer's picture of what's printing. Press it to see the printer's camera across the whole deck.</li>
+            <li>Turn the dials to set the nozzle and bed temperatures and the print speed; hold a printer's key to pause, stop, preheat or cool down.</li>
+            <li>The spools in their own colours, with the material and how much is left when the AMS knows.</li>
+            <li>Finds your printers on the network, and takes their access codes from Bambu Studio when it can.</li>
+          </ul>
+          <div class="needs">
+            <h3>What it needs</h3>
+            <ul>
+              <li>Bambu Lab printers on your local network</li>
+              <li>The Stream Deck app 7.1 or later, and a Stream Deck+</li>
+              <li>Node.js 20 or later</li>
+              <li><code>ffmpeg</code>, for the camera</li>
+              <li>Developer Mode on the printer, to control it</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="shot-deck">
+          <img src="images/print-deck-both-800.webp" srcset="images/print-deck-both-800.webp 1x, images/print-deck-both-1600.webp 2x" width="800" height="466" loading="lazy"
+            alt="The touch strip showing both printers side by side: the A1 mini at 0%, heating its bed, and the X1C at 67%, printing.">
+          <figcaption>Press the first dial to see both printers side by side.</figcaption>
+        </figure>
+
+        <div class="actions">
+          <a class="button" href="https://github.com/AlexMC/print-deck">Print Deck on GitHub</a>
+          <a href="https://github.com/AlexMC/print-deck#install">How to install Print Deck</a>
+        </div>
+      </section>
+
+      <section class="project" id="deck-attention" aria-labelledby="deck-attention-title">
+        <h2 id="deck-attention-title">deck-attention</h2>
+        <p>A small local bus for what needs you. Stream Deck lets a plugin draw only on its own keys and switch only to its own profiles. deck-attention lets your decks show each other's items, and opens each one in the deck it belongs to.</p>
+
+        <div class="details">
+          <ol>
+            <li>Each source writes what waits on you to a small file in a shared folder: Rex its blocked, failed and finished panes, Print Deck its printers.</li>
+            <li>Every deck that takes part lists the others' items after its own: Rex Deck in its Inbox, Print Deck in its Alerts. Pocket Deck counts them in the menu bar.</li>
+            <li>Opening an item switches your Stream Deck+ to the profile of the deck it belongs to, and shows it there.</li>
+          </ol>
+          <div class="needs">
+            <h3>What it needs</h3>
+            <ul>
+              <li>Node.js, for its library, which has no dependencies</li>
+              <li>Or no library at all: any program can write the file</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure>
+<pre tabindex="0"><code>{
+  "version": 1,
+  "source": "me.alexcarvalho.printdeck",
+  "name": "Print Deck",
+  "updated": "2026-12-08T16:20:05Z",
+  "expires": "2026-12-08T16:22:05Z",
+  "items": [{
+    "id": "00M09A123456789",
+    "level": "done",
+    "title": "P2 X1C",
+    "detail": "full_size_hex_spool_plate_1",
+    "ref": "00M09A123456789"
+  }]
+}</code></pre>
+          <figcaption>Print Deck's file when a print has finished, shortened. A source that stops updating its file drops off when it expires.</figcaption>
+        </figure>
+
+        <div class="actions">
+          <a class="button" href="https://github.com/AlexMC/deck-attention">deck-attention on GitHub</a>
+          <a href="https://github.com/AlexMC/deck-attention/blob/main/SPEC.md">The deck-attention protocol</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Made by Alexandre Carvalho. Each project is open source, under the MIT license. Elgato and Stream Deck are trademarks of Corsair; Bambu Lab, X1, A1 and AMS of Bambu Lab; Rex is made by Superlogical. These projects aren't affiliated with them.</p>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="https://github.com/AlexMC/stream-deck">This site's source</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
