@@ -41,7 +41,7 @@
       <section class="intro" aria-labelledby="title">
         <h1 id="title">Stream Deck+ tools for the Mac</h1>
         <p class="lede">Four open-source projects for Elgato's Stream Deck+ on macOS: a floating window that runs your Stream Deck plugins when the deck isn't with you, a plugin for the coding agents running in Rex, one for Bambu Lab 3D printers, and a small bus that lets them show each other what needs you.</p>
-        <p class="status">There are no downloads yet. Each project's README explains how to build and install it.</p>
+        <p class="status">Rex Deck and Print Deck can be downloaded and opened in the Stream Deck app. Pocket Deck and deck-attention are built from source, as their READMEs explain.</p>
         <nav class="contents" aria-label="Projects">
           <ul>
             <li><a href="#pocket-deck">Pocket Deck</a><span>Your Stream Deck+ in a floating window, on any Mac.</span></li>
@@ -116,14 +116,13 @@
             <li>A key's colour is what its agent reports: blue for working, yellow for needs you, green for done, red for failed. A key whose agent waits on you blinks until you look at it.</li>
             <li>The Inbox counts what waits on you, the agents that are blocked, failed or finished, and takes you through them with what each one asked on the touch strip.</li>
             <li>Actions send Continue, Status, Verify, Zoom or Stop to the pane you're in.</li>
-            <li>A port of <a href="https://github.com/Pimpmuckl/herdr-streamdeck">herdr-streamdeck</a>, by Jonathan Liebig and contributors, from Herdr to Rex.</li>
+            <li>A port of herdr-streamdeck, by Jonathan Liebig and contributors, from Herdr to Rex.</li>
           </ul>
           <div class="needs">
             <h3>What it needs</h3>
             <ul>
-              <li>Rex, with its <code>rex</code> command on your <code>PATH</code> and Remote Control on</li>
+              <li>Rex, with Remote Control on in its settings</li>
               <li>The Stream Deck app 7.1 or later, and a Stream Deck+</li>
-              <li>Node.js 20 or later</li>
             </ul>
           </div>
         </div>
@@ -135,8 +134,9 @@
         </figure>
 
         <div class="actions">
-          <a class="button" href="https://github.com/AlexMC/rex-deck">Rex Deck on GitHub</a>
+          <a class="button" href="https://github.com/AlexMC/rex-deck/releases/latest">Download Rex Deck</a>
           <a href="https://github.com/AlexMC/rex-deck#install">How to install Rex Deck</a>
+          <a href="https://github.com/AlexMC/rex-deck">Rex Deck on GitHub</a>
         </div>
       </section>
 
@@ -163,7 +163,7 @@
             <ul>
               <li>Bambu Lab printers on your local network</li>
               <li>The Stream Deck app 7.1 or later, and a Stream Deck+</li>
-              <li>Node.js 20 or later</li>
+              <li>Node.js 20 or later, for the setup</li>
               <li><code>ffmpeg</code>, for the camera</li>
               <li>Developer Mode on the printer, to control it</li>
             </ul>
@@ -177,8 +177,9 @@
         </figure>
 
         <div class="actions">
-          <a class="button" href="https://github.com/AlexMC/print-deck">Print Deck on GitHub</a>
+          <a class="button" href="https://github.com/AlexMC/print-deck/releases/latest">Download Print Deck</a>
           <a href="https://github.com/AlexMC/print-deck#install">How to install Print Deck</a>
+          <a href="https://github.com/AlexMC/print-deck">Print Deck on GitHub</a>
         </div>
       </section>
 
