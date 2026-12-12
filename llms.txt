@@ -1,6 +1,6 @@
 # Stream Deck+ tools for the Mac
 
-> Four open-source projects by Alexandre Carvalho for Elgato's Stream Deck+ on macOS, all under the MIT license. Rex Deck and Print Deck are downloaded from their GitHub releases as .streamDeckPlugin files; Pocket Deck and deck-attention are built from source, as their READMEs explain.
+> Four open-source projects by Alexandre Carvalho for Elgato's Stream Deck+ on macOS, all under the MIT license. Pocket Deck is a Developer ID signed, notarized DMG; Rex Deck and Print Deck are .streamDeckPlugin files; all three come from their GitHub releases. deck-attention is a library on npm.
 
 - Pocket Deck runs your Stream Deck+ profiles and their plugins in a floating window, for when the deck isn't with you, and shows that panel on your other Macs over Tailscale.
 - Rex Deck is a Stream Deck+ plugin for the coding agents running in Rex (superlogical.com/rex): pin panes to keys, see each agent's state, go through the ones that need you, and send common prompts.
@@ -10,11 +10,13 @@
 ## Projects
 
 - [Pocket Deck](https://github.com/AlexMC/pocket-deck): README with setup, use, skins and notes for plugin authors
+- [Pocket Deck download](https://github.com/AlexMC/pocket-deck/releases/latest): the latest release, a notarized DMG
 - [Rex Deck](https://github.com/AlexMC/rex-deck): README with install, the keys and dials, and how it talks to Rex
 - [Rex Deck download](https://github.com/AlexMC/rex-deck/releases/latest): the latest release
 - [Print Deck](https://github.com/AlexMC/print-deck): README with install, Developer Mode, the keys and dials, and how it talks to the printers
 - [Print Deck download](https://github.com/AlexMC/print-deck/releases/latest): the latest release
 - [deck-attention](https://github.com/AlexMC/deck-attention): README and the library
+- [deck-attention on npm](https://www.npmjs.com/package/deck-attention): `npm install deck-attention`
 - [deck-attention protocol](https://github.com/AlexMC/deck-attention/blob/main/SPEC.md): the file format and how items are opened
 
 ## This site

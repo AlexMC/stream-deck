@@ -41,7 +41,7 @@
       <section class="intro" aria-labelledby="title">
         <h1 id="title">Stream Deck+ tools for the Mac</h1>
         <p class="lede">Four open-source projects for Elgato's Stream Deck+ on macOS: a floating window that runs your Stream Deck plugins when the deck isn't with you, a plugin for the coding agents running in Rex, one for Bambu Lab 3D printers, and a small bus that lets them show each other what needs you.</p>
-        <p class="status">Rex Deck and Print Deck can be downloaded and opened in the Stream Deck app. Pocket Deck and deck-attention are built from source, as their READMEs explain.</p>
+        <p class="status">Pocket Deck is a signed and notarized Mac app; Rex Deck and Print Deck open in the Stream Deck app; deck-attention is a library on npm.</p>
         <nav class="contents" aria-label="Projects">
           <ul>
             <li><a href="#pocket-deck">Pocket Deck</a><span>Your Stream Deck+ in a floating window, on any Mac.</span></li>
@@ -89,14 +89,14 @@
               <li>macOS 14 or later</li>
               <li>The Stream Deck app, with your Stream Deck+ profiles, on the Mac with the deck</li>
               <li>Tailscale, to reach it from another Mac</li>
-              <li>Node 24 and Swift 6, to build it</li>
             </ul>
           </div>
         </div>
 
         <div class="actions">
-          <a class="button" href="https://github.com/AlexMC/pocket-deck">Pocket Deck on GitHub</a>
+          <a class="button" href="https://github.com/AlexMC/pocket-deck/releases/latest">Download Pocket Deck</a>
           <a href="https://github.com/AlexMC/pocket-deck#install">How to install Pocket Deck</a>
+          <a href="https://github.com/AlexMC/pocket-deck">Pocket Deck on GitHub</a>
         </div>
       </section>
 
@@ -195,7 +195,7 @@
           <div class="needs">
             <h3>What it needs</h3>
             <ul>
-              <li>Node.js, for its library, which has no dependencies</li>
+              <li>Node.js, for its library on npm, which has no dependencies</li>
               <li>Or no library at all: any program can write the file</li>
             </ul>
           </div>
@@ -221,6 +221,7 @@
 
         <div class="actions">
           <a class="button" href="https://github.com/AlexMC/deck-attention">deck-attention on GitHub</a>
+          <a href="https://www.npmjs.com/package/deck-attention">deck-attention on npm</a>
           <a href="https://github.com/AlexMC/deck-attention/blob/main/SPEC.md">The deck-attention protocol</a>
         </div>
       </section>
